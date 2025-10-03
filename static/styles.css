@@ -1,0 +1,40 @@
+* {
+    font-family: "Roboto", sans-serif;
+}
+
+#form-registro {
+    margin: 0 auto;
+    width: 400px;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#form-login {
+    margin: 0 auto;
+    width: 400px;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+    padding: 10px;
+}
+
+.btn-form {
+    background-color: rgb(24, 77, 156);
+    margin-left: 35%;
+    color: rgb(255, 255, 255);
+    padding: 8px 10px;
+    cursor: pointer;
+    border-radius: 12px;
+    box-shadow: 1px 1px 1px black;
+}
+
+.btn-form:hover {
+    background: transparent;
+    color: rgb(0, 0, 0);
+    transition: 0.3s ease-in-out;
+}
